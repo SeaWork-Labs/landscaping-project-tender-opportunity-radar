@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "绿化工程招投标采购机会雷达"
+display_name_en: "Landscaping Project Tender Opportunity Radar"
+short_description: "查询绿化工程招投标采购机会"
+description: "查询园林绿化施工、道路及公园绿化、景观种植、苗木栽植、绿地提升、边坡与河道绿化、生态修复绿化、灌溉配套和施工期养护等招投标采购机会，按项目场景、施工与苗木范围、采购阶段、面积数量、资质工期、金额口径和原文证据整理。"
+default_prompt: "使用 $landscaping-project-tender-opportunity-radar 查询绿化工程招投标采购机会，并保留项目场景、施工苗木范围、采购阶段、面积数量和金额口径的核验状态。"
+examples_zh:
+  - "查全国近30天绿化工程招投标采购项目，先看第1页。"
+  - "查江苏道路绿化、公园绿化和绿地提升工程采购机会。"
+  - "分析近6个月绿化工程中标线索，说明施工苗木范围、采购阶段和金额口径。"
+examples_en:
+  - "Find nationwide landscaping project tenders from the past 30 days, starting with page one."
+  - "Find road greening, park landscaping, and green-space improvement opportunities in Jiangsu."
+  - "Analyze six months of landscaping project awards by works and plant scope, procurement stage, and amount basis."
+interface:
+  display_name: "绿化工程招投标采购机会雷达"
+  short_description: "查询绿化工程招投标采购机会"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $landscaping-project-tender-opportunity-radar 查询绿化工程招投标采购机会。"
